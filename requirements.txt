@@ -1,0 +1,7 @@
+gradio
+opencv-python
+qrcode[pil]
+numpy
+mediapipe
+tensorflow
+Pillow
